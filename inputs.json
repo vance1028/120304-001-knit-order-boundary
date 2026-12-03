@@ -1,0 +1,158 @@
+{
+  "machines": [
+    {
+      "id": "L1",
+      "kind": "counter",
+      "side": "L"
+    },
+    {
+      "id": "R1",
+      "kind": "piece",
+      "side": "R"
+    },
+    {
+      "id": "R2",
+      "kind": "counter",
+      "side": "R"
+    }
+  ],
+  "orders": [
+    {
+      "id": "O7",
+      "design": "deer-v1",
+      "size": 39,
+      "sameDye": true,
+      "firstPairs": 6
+    },
+    {
+      "id": "O8",
+      "design": "deer-v2",
+      "size": 39,
+      "sameDye": false,
+      "firstPairs": 4
+    }
+  ],
+  "machine": [
+    {
+      "id": "mf",
+      "kind": "configured",
+      "unit": "L1",
+      "boot": "l1",
+      "counter": 21,
+      "design": "deer-v2"
+    },
+    {
+      "id": "e20",
+      "kind": "drop",
+      "unit": "L1",
+      "boot": "l1",
+      "counter": 23,
+      "basket": "L-7"
+    },
+    {
+      "id": "p34",
+      "kind": "purged",
+      "unit": "L1",
+      "boot": "l1",
+      "counter": 24
+    },
+    {
+      "id": "e34",
+      "kind": "piece",
+      "unit": "R1",
+      "boot": "r1",
+      "piece": "pr7",
+      "started": 18,
+      "dropped": 32,
+      "design": "deer-v1",
+      "dye": "D4",
+      "basket": "R-5"
+    },
+    {
+      "id": "e51",
+      "kind": "drop",
+      "unit": "R2",
+      "boot": "r2-new",
+      "counter": 1,
+      "basket": "R-8"
+    }
+  ],
+  "inspection": [
+    {
+      "basket": "L-7",
+      "id": "i1",
+      "confirmed": {
+        "design": "deer-v1",
+        "dye": "D4",
+        "quantity": 1
+      }
+    },
+    {
+      "basket": "R-8",
+      "id": "i2",
+      "confirmed": {
+        "design": "deer-v1",
+        "dye": "D6",
+        "quantity": 1
+      }
+    }
+  ],
+  "dispatch": [
+    {
+      "id": "d1",
+      "kind": "request",
+      "order": "O7",
+      "design": "deer-v2",
+      "applies": "later"
+    },
+    {
+      "id": "d2",
+      "kind": "packed",
+      "order": "O7",
+      "box": "box1",
+      "baskets": [
+        "L-7",
+        "R-5"
+      ]
+    },
+    {
+      "id": "d3",
+      "kind": "sent",
+      "order": "O7",
+      "box": "box1"
+    }
+  ],
+  "assignment": [
+    {
+      "id": "a1",
+      "kind": "hold",
+      "order": "O7",
+      "unit": "R1",
+      "side": "R",
+      "qty": 6
+    },
+    {
+      "id": "a2",
+      "kind": "redirect",
+      "order": "O7",
+      "from": "R1",
+      "unit": "R2",
+      "side": "R",
+      "qty": 2
+    },
+    {
+      "id": "a3",
+      "kind": "yarn-read",
+      "unit": "R2",
+      "boot": "r2-new",
+      "dye": "D6"
+    },
+    {
+      "id": "a4",
+      "kind": "ack",
+      "unit": "R2",
+      "boot": "r2-new",
+      "order": "O7"
+    }
+  ]
+}
