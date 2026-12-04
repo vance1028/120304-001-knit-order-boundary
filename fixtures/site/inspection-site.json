@@ -1,0 +1,16 @@
+{
+  "inspection": [
+    {
+      "basket": "L-7",
+      "id": "i1",
+      "confirmed": { "design": "deer-v1", "dye": "D4", "quantity": 1 },
+      "note": "按筐抽查：L-7 清筒前段确认为旧款 deer-v1/D4 一件"
+    },
+    {
+      "basket": "R-8",
+      "id": "i2",
+      "confirmed": { "design": "deer-v1", "dye": "D6", "quantity": 1 },
+      "note": "R2 备用机首筐：deer-v1/D6 一件，染批与 D4 首批不同"
+    }
+  ]
+}

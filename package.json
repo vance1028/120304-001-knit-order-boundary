@@ -1,12 +1,18 @@
 {
   "name": "knit-order-boundary",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
   "engines": {
     "node": ">=24 <25"
   },
   "scripts": {
-    "test": "node --test"
-  }
+    "test": "node --test",
+    "start": "node src/cli.mjs serve",
+    "stations": "node tools/run-stations.mjs",
+    "demo": "node scripts/demo.mjs && node scripts/handover.mjs",
+    "demo:site": "node scripts/demo.mjs",
+    "handover": "node scripts/handover.mjs"
+  },
+  "description": "节庆袜赶单：两代针织机来件接入、改版与移产办理、检验证据、同色批配对装箱与实物溯源"
 }

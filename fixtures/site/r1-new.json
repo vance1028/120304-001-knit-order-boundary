@@ -1,0 +1,19 @@
+{
+  "machines": [
+    { "id": "R1", "kind": "piece", "side": "R", "note": "新机台：报单件标识与开始/落件两个时刻" }
+  ],
+  "machine": [
+    {
+      "id": "e34",
+      "kind": "piece",
+      "unit": "R1",
+      "boot": "r1",
+      "piece": "pr7",
+      "started": 18,
+      "dropped": 32,
+      "design": "deer-v1",
+      "dye": "D4",
+      "basket": "R-5"
+    }
+  ]
+}

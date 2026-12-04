@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>成对袜赶单 · 机台—检验—装箱交付台</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">🧦 成对袜赶单交付台 <span class="sub">本地 Node.js · 两代机台来件 · 同色批配对溯源</span></div>
+    <div class="status" id="health">连接中…</div>
+  </header>
+
+  <nav class="tabs" id="tabs">
+    <button data-tab="overview" class="active">交付总览</button>
+    <button data-tab="machines">机台实况</button>
+    <button data-tab="inventory">实物与检验</button>
+    <button data-tab="orders">订单 · 改版 · 移产</button>
+    <button data-tab="packing">装箱台</button>
+    <button data-tab="trace">实物溯源</button>
+    <button data-tab="connect">设备接入</button>
+  </nav>
+
+  <main id="view"></main>
+
+  <div id="toast" class="toast hidden"></div>
+  <script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "machines": [
+    { "id": "R2", "kind": "counter", "side": "R", "note": "备用机接右侧后启用新启动段 r2-new，累计计数独立清零" }
+  ],
+  "machine": [
+    { "id": "e51", "kind": "drop", "unit": "R2", "boot": "r2-new", "counter": 1, "basket": "R-8", "note": "新 boot 第 1 件落筐" },
+    { "id": "a3", "kind": "yarn-read", "unit": "R2", "boot": "r2-new", "dye": "D6", "note": "纱线通道读数：实际染批 D6，与 O7 首批 D4 不同" }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "machines": [
+    { "id": "R3", "kind": "counter", "side": "R", "note": "演示用备用机：承接 O8 右侧 deer-v2 移产" }
+  ],
+  "machine": [
+    { "id": "r3-cfg", "kind": "configured", "unit": "R3", "boot": "r3", "counter": 0, "design": "deer-v2" },
+    { "id": "r3-yarn", "kind": "yarn-read", "unit": "R3", "boot": "r3", "dye": "D8" },
+    { "id": "r3-drop1", "kind": "drop", "unit": "R3", "boot": "r3", "counter": 1, "basket": "R-9" }
+  ]
+}

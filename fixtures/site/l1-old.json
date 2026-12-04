@@ -1,0 +1,11 @@
+{
+  "machines": [
+    { "id": "L1", "kind": "counter", "side": "L", "note": "旧机台：只有本机启动段累计落件计数与纱线通道读数" }
+  ],
+  "machine": [
+    { "id": "mf", "kind": "configured", "unit": "L1", "boot": "l1", "counter": 21, "design": "deer-v2", "note": "换款配置读数（命令意图，不是清空证明）" },
+    { "id": "e20", "kind": "drop", "unit": "L1", "boot": "l1", "counter": 23, "basket": "L-7", "note": "清筒前落筐段，计数 23 < purged 24" },
+    { "id": "p34", "kind": "purged", "unit": "L1", "boot": "l1", "counter": 24, "note": "实际清筒换款证据" },
+    { "id": "e40", "kind": "drop", "unit": "L1", "boot": "l1", "counter": 25, "basket": "L-10", "note": "清筒后新款 deer-v2 落筐段" }
+  ]
+}
