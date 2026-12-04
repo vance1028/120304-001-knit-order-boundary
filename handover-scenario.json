@@ -1,0 +1,112 @@
+{
+  "contracts": {
+    "dyeLot": "D7",
+    "spareYarnPairs": 1,
+    "old": {
+      "box": "box-O",
+      "requiredColor": "D7",
+      "leftReady": 1,
+      "rightRemaining": 1,
+      "latestAt": 26
+    },
+    "new": {
+      "box": "box-N",
+      "requiredColor": "D7",
+      "rightReady": 1,
+      "leftRemaining": 1,
+      "latestAt": 27
+    }
+  },
+  "before": [
+    {
+      "at": 21,
+      "kind": "old-machine-has-tail",
+      "object": "old",
+      "subject": "boot-old"
+    },
+    {
+      "at": 22,
+      "kind": "yarn-sealed-received",
+      "object": "D7",
+      "subject": "spare"
+    },
+    {
+      "at": 22,
+      "kind": "spare-fits-both-orders",
+      "object": "spare",
+      "subject": "D7"
+    },
+    {
+      "at": 23,
+      "kind": "new-order-change-confirmed",
+      "object": "new",
+      "subject": "box-N"
+    }
+  ],
+  "branches": [
+    [
+      {
+        "at": 23,
+        "kind": "reserved-for-old",
+        "object": "D7",
+        "subject": "old"
+      },
+      {
+        "at": 24,
+        "kind": "actual-yarn-loaded",
+        "object": "spare",
+        "subject": "old"
+      },
+      {
+        "at": 25,
+        "kind": "piece-inspected",
+        "object": "old",
+        "subject": "right-D7"
+      },
+      {
+        "at": 26,
+        "kind": "box-handed-out",
+        "object": "old",
+        "subject": "box-O"
+      },
+      {
+        "at": 27,
+        "kind": "makeup-slot-accepted",
+        "object": "new",
+        "subject": "box-N"
+      }
+    ],
+    [
+      {
+        "at": 23,
+        "kind": "delayed-approved",
+        "object": "old",
+        "subject": "box-O"
+      },
+      {
+        "at": 24,
+        "kind": "actual-yarn-loaded",
+        "object": "spare",
+        "subject": "new"
+      },
+      {
+        "at": 25,
+        "kind": "piece-inspected",
+        "object": "new",
+        "subject": "left-D7"
+      },
+      {
+        "at": 26,
+        "kind": "box-handed-out",
+        "object": "new",
+        "subject": "box-N"
+      },
+      {
+        "at": 27,
+        "kind": "inspect-old-tail-asked",
+        "object": "old",
+        "subject": "box-O"
+      }
+    ]
+  ]
+}
